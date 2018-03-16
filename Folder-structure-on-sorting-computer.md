@@ -1,0 +1,1 @@
+todo: describe folder structure on computer - we should also copy a backup to github or the to_sort folder

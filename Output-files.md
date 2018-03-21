@@ -7,6 +7,8 @@ http://mountainsort.readthedocs.io/en/latest/first_sort.html?highlight=output%20
 
 These are matlab files, created by the post-processing matlab script.
 
+## Snippet waveforms
+
 > datasave_all
 
 > datasave_separate

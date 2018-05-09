@@ -6,6 +6,7 @@
 ### parameters.txt
 This should be added to every recording folder before the analysis is done. The first row should have the session type, which is either vr or openfield. The second line should have the location on the server starting from your name, so for example:
 > openfield
+
 > Klara/Open_field_opto_tagging_p038/M3_2018-03-13_10-44-37_of
 
 ### dead_channels.txt

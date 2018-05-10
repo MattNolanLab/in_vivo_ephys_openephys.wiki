@@ -37,9 +37,13 @@ In these spreadsheets, each row represents a cluster. In the next section, I wil
 
 **nspikes** - number of spikes that belong to the cluster [278960]
 
-**coverage** - percentage of the surface area of the open field arena that the animal covered
+**coverage** - percentage of the surface area of the open field arena that the animal covered during the exploration
+
+The arena is binned to 2.5 cm * 2.5 cm squares, and then based on the position information, the percentage of bins visited by the animal is calculated.
 
 **avgFR** - average firing rate
+
+The total number of spikes (within the cluster) is divided by the total recording time.
 
 ### Waveform data
 **maxamplitude**

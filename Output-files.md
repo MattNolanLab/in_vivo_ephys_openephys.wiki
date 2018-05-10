@@ -26,6 +26,7 @@ This script runs on a folder that may contain multiple recording folders, and sa
 
 In these spreadsheets, each row represents a cluster. In the next section, I will define what the columns of this spreadsheet are.
 
+### Basic session information and IDs
 **animal** - name of animal taken from the first part of the folder name, [M6]
 
 **day** - date of the recording based on folder name, [12/03/2018]
@@ -36,58 +37,103 @@ In these spreadsheets, each row represents a cluster. In the next section, I wil
 
 **nspikes** - number of spikes that belong to the cluster [278960]
 
-**coverage**
-**avgFR**
+**coverage** - percentage of the surface area of the open field arena that the animal covered
+
+**avgFR** - average firing rate
+
+### Waveform data
 **maxamplitude**
-**maxchannel**
+
+**maxchannel** - the channel of the tetrode where the event was detected with the highest amplitude
+
 **spikewidth**
+
+### Head-direction data
 **HD_maxFR**
+
 **meanHD**
+
 **r_HD**
 
 ### These values are calculated from data when the mouse was stationary
 **skaggs**
+
 **sparsity**
+
 **spatialcoherence**
+
 **maxFRspatial**
+
 **gridscore**
 
 ### These values are calculated from data when the mouse was not stationary (running)
 **skaggsrun**
+
 **sparsrun**
+
 **spatialcoherencerun**
+
 **maxFRspatialrun**
+
 **gridscorerun**
 
-### The following values are related to light stimulation
+
+### The following values are related to light stimulation - this is expecting 100 3 ms long pulses
 **lightscoreP**
+
 **lightscoreI**
+
 **lightlatency**
+
 **percentresponse**
+
+#### The same is calculated for the second set of 100 pulses
 
 **lightscore_p2**
 **lightscore_I2**
 **lightlatency2**
 **percentresponse2**
+
+#### This is for a 50Hz stimulation protocol (100ms on, 3ms pulses, 100ms off)
 **lightscore_p3**
+
 **lightscore_I3**
+
 **lightlatency3**
+
 **percentresponse3**
+
+#### This is for a 50Hz stimulation protocol (200ms on, 3ms pulses, 200ms off)
 **lightscore_p4**
+
 **lightscore_I4**
+
 **lightlatency4**
+
 **percentresponse4**
 
-**cluster**
-**goodcluster**
-**firing_rate**
-**FRpass**
+### These are calculated by the curation script
+
+**cluster** - cluster ID is repeated for readability
+
+**goodcluster** - 1 if the cluster passed curation criteria, 0 if not
+
+**firing_rate** - average firing rate repeated for readability
+
+**FRpass** - 1 if the firing rate it high enough for analysis, 0 if not
+
 **isolation**
-**isolationpass**
+
+**isolationpass** - 1 if cluster passed isolation criteria, 0 otherwise
+
 **noiseoverlap**
-**noiseoverlappass**
+
+**noiseoverlappass**  - 1 if cluster passed noise overlap criteria, 0 otherwise
+
 **peakSNR**
-**peakSNRpass**
+
+**peakSNRpass** -  - 1 if cluster passed peak signal to noise criteria, 0 otherwise
+
 **burstingparent**
 
 

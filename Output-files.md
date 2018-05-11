@@ -54,16 +54,19 @@ The total number of spikes (within the cluster) is divided by the total recordin
 
 ### Head-direction data
 _These are calculated in plothd.m and polat_hist.m and definitely need double checking_
-**HD_maxFR**
 
-**meanHD**
+**HD_maxFR** - maximum firing rate of the cell among firing rates calculated for each angle the animal's head can face
 
-**r_HD**
+**meanHD** - the mean direction the animal was facing
+
+**r_HD** - radius of inner firing histogram at max? this would represent how much the mouse was facing that way
 
 ### These values are calculated from data when the mouse was stationary
-**skaggs**
+**skaggs**  ??
 
-**sparsity**
+**sparsity** - script says : 'Warning this may all be incorrect' - quantifies how spatially sparse the firing of the cell is
+Jung et. al. 1994 J Neurosci.
+
 
 **spatialcoherence**
 

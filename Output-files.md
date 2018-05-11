@@ -10,15 +10,15 @@ http://mountainsort.readthedocs.io/en/latest/first_sort.html?highlight=output%20
 
 These are matlab files, created by the post-processing matlab script.
 
-## Spreadsheet containing high level information on clusters
+## Spreadsheet containing high level information on clusters. This is used by Makedatasheet later on.
 
-> datasave_all
+> datasave_all.mat
 
-> datasave_separate
+> datasave_separate.mat
 
 ------------------------------------------------------------------------------------------------------------------------
 # Outputs of Makedatasheet curation script
-This script runs on a folder that may contain multiple recording folders, and saves its output to the highest level.
+This script runs on a folder that may contain multiple recording folders, and saves its output to the highest level. It uses Firings0 and Firings1 files saved by the post-clustering script
 
 > data_all.csv - this is based on tetrode data where all channels were whitened together
 
@@ -53,6 +53,7 @@ The total number of spikes (within the cluster) is divided by the total recordin
 **spikewidth** - peak-trough of mean waveform, the mean is taken from the channel with the highest amplitude spike (given in number of samples)
 
 ### Head-direction data
+_These are calculated in plothd.m and polat_hist.m and definitely need double checking_
 **HD_maxFR**
 
 **meanHD**

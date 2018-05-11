@@ -46,11 +46,11 @@ The arena is binned to 2.5 cm * 2.5 cm squares, and then based on the position i
 The total number of spikes (within the cluster) is divided by the total recording time.
 
 ### Waveform data
-**maxamplitude**
+**maxamplitude** - This is the highest out of the 4 average amplitudes of the tetrode
 
-**maxchannel** - the channel of the tetrode where the event was detected with the highest amplitude
+**maxchannel** - the channel of the tetrode (1-4) that has the highest average amplitude
 
-**spikewidth**
+**spikewidth** - peak-trough of mean waveform (given in number of samples)
 
 ### Head-direction data
 **HD_maxFR**

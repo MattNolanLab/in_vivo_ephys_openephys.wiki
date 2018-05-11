@@ -50,7 +50,7 @@ The total number of spikes (within the cluster) is divided by the total recordin
 
 **maxchannel** - the channel of the tetrode (1-4) that has the highest average amplitude
 
-**spikewidth** - peak-trough of mean waveform (given in number of samples)
+**spikewidth** - peak-trough of mean waveform, the mean is taken from the channel with the highest amplitude spike (given in number of samples)
 
 ### Head-direction data
 **HD_maxFR**

@@ -54,14 +54,15 @@ The total number of spikes (within the cluster) is divided by the total recordin
 
 ### Head-direction data
 _These are calculated in plothd.m and polat_hist.m and definitely need double checking_
+_These are the three values (Peak, PFD, |r|) that are written above the HD plot on the output figure._
 
-**HD_maxFR** - maximum firing rate of the cell among firing rates calculated for each angle the animal's head can face. 
+**HD_maxFR** - maximum firing rate of the cell among firing rates calculated for each angle the animal's head can face. This is calculated by dividing the polar histogram of spikes of the cluster by the polar histogram of how much time the animal spent looking each way (spike_hist/head_dir_hist). Firing rate is given in Hz (1/s)
 _This is called frh_hd in plothd.m_
 
-**meanHD** - the mean direction the animal was facing
+**meanHD** - the mean direction the animal was facing when the cell fired. This is the 'preferred direction'. It is given in degrees.
 _This is called meandir_hd in plothd.m_
 
-**r_HD** - radius of inner firing histogram at max? this would represent how much the mouse was facing that way
+**r_HD** - radius of inner firing histogram at preferred direction. This represents how much the mouse was facing that way while the cell fired relative to the whole recording session.
 
 ### These values are calculated from data when the mouse was stationary
 **skaggs**  ??

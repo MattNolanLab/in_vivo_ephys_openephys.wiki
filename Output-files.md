@@ -62,10 +62,16 @@ _This is called frh_hd in plothd.m_
 **meanHD** - the mean direction the animal was facing when the cell fired. This is the 'preferred direction'. It is given in degrees.
 _This is called meandir_hd in plothd.m_
 
-**r_HD** - radius of inner firing histogram at preferred direction. This represents how much the mouse was facing that way while the cell fired relative to the whole recording session.
+**r_HD** - radius of head-direction histogram when the cell fired at preferred direction. This represents how much the mouse was facing that way while the cell fired relative to the whole recording session. x and y components of the firing vectors in the polar plot are calculated (sin and cos alpha are used in a unit circle). All x and y components of the polar plot are added together normalized to firing rate, and then 'r' is calculated by applying the Pythagorean theorem.
+This number is between 0 and 1, the higher the more direction specific the firing.
 
 ### These values are calculated from data when the mouse was stationary
 **skaggs**  ??
+According to Bri's thesis, this is called 'spatial information score' and was published by Skaggs, McNaughton and Markus (1993). This represents the amount of information about the location of the animal which is encoded in each spike.
+
+sum(Pi*Li/L*log2()Li/L),
+
+ where Li is the avg firing rate of a unit in the i-th bin, L is the overall avg firing rate, and pi is the probability of the animal being in the ith bin (dwell time in ith bin/total recording time).
 
 **sparsity** - script says : 'Warning this may all be incorrect' - quantifies how spatially sparse the firing of the cell is
 Jung et. al. 1994 J Neurosci.

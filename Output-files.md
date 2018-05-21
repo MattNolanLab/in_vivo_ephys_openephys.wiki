@@ -35,7 +35,7 @@ In these spreadsheets, each row represents a cluster. In the next section, I wil
 
 **cluster** - ID of cluster on given tetrode and day [10]
 
-**nspikes** - number of spikes that belong to the cluster [278960]
+**nspikes** - number of spikes that belong to the cluster from the whole session [278960]
 
 **coverage** - percentage of the surface area of the open field arena that the animal covered during the exploration
 

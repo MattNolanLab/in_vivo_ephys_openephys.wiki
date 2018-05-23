@@ -61,11 +61,11 @@ spkhd = is a vector of values of hd for times when the cell fired.
 sampling_rate = the sampling rate.
 subplots = indicates coordinates on the output figure where subplots should go.
 
-frh_hd
+frh_hd is calculated from frh, which is the polar histogram of the heading direction corresponding to firing of each spike normalized to the overall distribution of heading directions. It's the heading direction (degrees) at which the firing rate is maximal.
 
-meandir_hd
+meandir_hd is the same as frh_hd.
 
-r_hd
+r_hd is the radius of the preferred head direction.
 
 _These are calculated in plothd.m and polat_hist.m and definitely need double checking_
 _These are the three values (Peak, PFD, |r|) that are written above the HD plot on the output figure._

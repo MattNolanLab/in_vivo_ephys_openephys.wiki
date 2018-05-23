@@ -55,17 +55,17 @@ The total number of spikes (within the cluster) is divided by the total recordin
 ### Head-direction data
 function [frh_hd,meandir_hd,r_hd]=plothd(hd,spkhd,sampling_rate,subplots)
 
-Parameters
-hd is a vector calculated in readBonsai for each unit of time as the angle (degrees) of the line between two beads attached to the headstage. It is an output from get_position_data, which extracts it from the raw data with GetPostSyncedCorr, which uses readBonsai to extract data. Bonsai records positions of two beads on the headstage of the animal.
-spkhd = is a vector of values of hd for times when the cell fired.
-sampling_rate = the sampling rate.
-subplots = indicates coordinates on the output figure where subplots should go.
+**Parameters**
+**hd** is a vector calculated in readBonsai for each unit of time as the angle (degrees) of the line between two beads attached to the headstage. It is an output from get_position_data, which extracts it from the raw data with GetPostSyncedCorr, which uses readBonsai to extract data. Bonsai records positions of two beads on the headstage of the animal.
+**spkhd** = is a vector of values of hd for times when the cell fired.
+**sampling_rate** = the sampling rate.
+**subplots** = indicates coordinates on the output figure where subplots should go.
 
-frh_hd is calculated from frh, which is the polar histogram of the heading direction corresponding to firing of each spike normalized to the overall distribution of heading directions. It's the heading direction (degrees) at which the firing rate is maximal.
+**frh_hd** is calculated from **frh**, which is the polar histogram of the heading direction corresponding to firing of each spike normalized to the overall distribution of heading directions. It's the heading direction (degrees) at which the firing rate is maximal.
 
-meandir_hd is the same as frh_hd.
+**meandir_hd** is the same as frh_hd.
 
-r_hd is the radius of the preferred head direction.
+**r_hd** is the radius of the preferred head direction.
 
 _These are calculated in plothd.m and polat_hist.m and definitely need double checking_
 _These are the three values (Peak, PFD, |r|) that are written above the HD plot on the output figure._

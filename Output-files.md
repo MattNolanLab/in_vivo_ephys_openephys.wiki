@@ -92,6 +92,8 @@ Jung et. al. 1994 J Neurosci.
 
 
 **spatialcoherence** - spatial coherence is calculated based on what was described in Kubie et. al. 1990 J Neurosci., use Fisher r-Z' transform to normalise the correlation +-1.96 are 95% confidence interval
+http://www.jneurosci.org/content/jneuro/9/12/4101.full.pdf
+Spatial coherence is an estimate of firing pattern quality. The third estimate of orderliness of the spatial firing distribution is a first-order autocorrelation that will be called 'coherence'. Coherence is the z-transform of the correlation between a list of firing rates in each pixel and a corresponding list of firing rates averaged over the 8 nearest neighbors of each pixel. Coherence measures the extent to which the firing rate in a pixel is predicted by the rates of its neighbors, and therefore estimated the local orderliness of the spatial firing pattern.
 
 **maxFRspatial** - firing rate is calculated for each bin of the open field, and the highest number is taken out of these
 

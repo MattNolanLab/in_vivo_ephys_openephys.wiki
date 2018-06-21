@@ -1,3 +1,7 @@
+This step can only be done if your sorting successfully finished. You can run this on the server, there's no need to download the folders. The output of this step is a .csv file with high level information on each cluster, such as quality and scores. The script also reorganizes your figures into accepted and rejected folders based on whether they passed curation thresholds or not.
+There is some explanation on the values found in the csv file [here.](https://github.com/MattNolanLab/in_vivo_ephys_openephys/wiki/Output-files)
+
+
 (1) Install MATLAB on your computer. It should be version R2016b. The University's website has instructions on how to do this.
 
 (2) Download/clone (look up git clone) the whole analysis repository onto your computer.

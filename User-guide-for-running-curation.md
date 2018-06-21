@@ -6,7 +6,7 @@
 
 (4) Right click on that folder on the left side of your screen an 'add folder and subfodlers to path' - this adds this folder to the matlab path, so it'll look for scripts in there when you try to run it.
 
-(5) Navigate to the folder that has all the recording folders that you want to curate. (So not in the actual recording folder that has all the ephys files, but one level up.) Note that the current version of the script (21/6/2018) cannot handle folders that don't end ad _of
+(5) Navigate to the folder that has all the recording folders that you want to curate. (So not in the actual recording folder that has all the ephys files, but one level up.) Note that the current version of the script (21/6/2018) cannot handle folders that don't end like _of - send a pull request if you do a patch for that, please! Otherwise, rename the files
 
 (6) Type Makedatasheet in the command line (middle)
 

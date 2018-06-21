@@ -12,5 +12,5 @@
 
 This should run on all the recording folders in the folder you navigated to.
 
-**TLDR Install matlab R2016b, add analysis code to matlab path, and run Makedarasheet from folder that has all analysis folders**
+**TLDR Install matlab R2016b, add analysis code to matlab path, and run Makedarasheet from folder that has all recording folders**
 

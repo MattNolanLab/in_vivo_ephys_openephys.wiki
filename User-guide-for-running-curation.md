@@ -2,7 +2,7 @@ This step can only be done if your sorting successfully finished. You can run th
 There is some explanation on the values found in the csv file [here.](https://github.com/MattNolanLab/in_vivo_ephys_openephys/wiki/Output-files)
 
 
-(1) Install MATLAB on your computer. It should be version R2016b. The University's website has instructions on how to do this.
+(1) Install MATLAB on your computer. It should be version R2016b. The University's website has [instructions](https://www.ed.ac.uk/information-services/computing/desktop-personal/software/main-software-deals/matlab) on how to do this.
 
 (2) Download/clone (look up git clone) the whole analysis repository onto your computer.
 

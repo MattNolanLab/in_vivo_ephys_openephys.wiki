@@ -1,3 +1,4 @@
+# Mountainsort 
 * Package: mountainsort
 * Status: install ok installed
 * Priority: optional
@@ -12,3 +13,12 @@
 
 You can get this information by entering this command on the terminal:
 `dpkg -s mountainsort`
+
+# Ubuntu operating system on sorting computer
+command to get information: `lsb_release -a`
+* No LSB modules are available.
+* Distributor ID:	Ubuntu
+* Description:	Ubuntu 16.04.3 LTS
+* Release:	16.04
+* Codename:	xenial
+

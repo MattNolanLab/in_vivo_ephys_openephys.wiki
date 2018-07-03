@@ -22,3 +22,8 @@ command to get information: `lsb_release -a`
 * Release:	16.04
 * Codename:	xenial
 
+# Python
+Python 3.5.1 |Anaconda 4.0.0 (64-bit)
+
+# Matlab
+R2016b

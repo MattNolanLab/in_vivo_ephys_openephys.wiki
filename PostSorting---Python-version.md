@@ -1,5 +1,5 @@
 The Python version of the post-clustering analysis runs after MountainSort, and uses the Bonsai, OpenEphys, and MountainSort outputs to analyze the sorted data. This is currently implemented only for open field sessions.
-Two data frames are constructed, one for the session, and one for the clusters.
+Two data frames are constructed, one for the session, and one for the clusters. New code should be added in a way that it either relies on the data frames, or if the raw data is needed then the processed data should be added to the data frames. Results of subsequent analyses should be added into these data frames as new columns. For instance, if we implement calculating the grid score of cells, this should be a new column in the data frame that contains information on clusters. 
 
 The 'session' data frame contains processed data describing the position and head-direction of the animal.
 

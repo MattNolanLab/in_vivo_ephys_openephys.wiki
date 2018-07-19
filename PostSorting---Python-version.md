@@ -28,6 +28,6 @@ The 'clusters' data frame contains data for each cluster and their spatial firin
 * position_x_pixels : x coordinate of position of animal in arena in pixels corresponding to each firing event from the exploration
 * position_y_pixels : y coordinate of position of animal in arena in pixels corresponding to each firing event from the exploration
 * hd : head-direction of animal in degrees corresponding to each firing event from the exploration
-* firing_maps: binned data array for each cluster with firing rate maps
+* firing_maps : binned data array for each cluster with firing rate maps
 
 

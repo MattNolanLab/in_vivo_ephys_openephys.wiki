@@ -1,6 +1,7 @@
 The number of graphs the script makes will depend on the type of data available. It will generate one figure for each sorted cluster.
 
 For all recordings:
+
 (1) Plot waveforms
 
 (2) Plot 2 autocorrelograms

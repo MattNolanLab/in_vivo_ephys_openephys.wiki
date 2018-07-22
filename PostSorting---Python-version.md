@@ -1,7 +1,7 @@
 The Python version of the post-clustering analysis runs after MountainSort, and uses the Bonsai, OpenEphys, and MountainSort outputs to analyze the sorted data. This is currently implemented only for open field sessions. Two data frames are constructed, one for the session, and one for the clusters.
 
 New analysis code should be added in a way that uses these data frames. If analyses require access to raw data, then a processing step should be used to add the required data to the data frames. Results of subsequent analyses should be added into these data frames as new columns. For instance, if we implement calculating the grid score of cells, this should be a new column in the data frame that contains information on clusters. 
-
+***
 The 'session' data frame contains processed data describing the position and head-direction of the animal. Each row is data from one session. The columns are organized as follows:
 
 **synced_spatial_data** 
@@ -17,6 +17,21 @@ _(this is the name of the df in the main code)_
 
 
 ![image](https://user-images.githubusercontent.com/16649631/43050245-5eea9e2a-8dfd-11e8-91b7-523131494dee.png)
+
+### Example function to calculate speed
+
+Calculate array 'elapsed_time' from the time column of the position data frame:
+
+`elapsed_time = position_data['time_seconds'].diff()`
+
+Calculate distance traveled based on x and y position coordinates using Pythagorean theorem:
+
+`distance_travelled = np.sqrt(position_data['position_x'].diff().pow(2) + position_data['position_y'].diff().pow(2))`
+
+Calculate speed and add it to 'position_data' data frame by dividing distance traveled by elapsed time for each data point:
+`position_data['speed'] = distance_travelled / elapsed_time`
+
+***
 
 The 'clusters' data frame contains data for each cluster and their spatial firing. Each row is a cluster. The columns are organized as follows:
 

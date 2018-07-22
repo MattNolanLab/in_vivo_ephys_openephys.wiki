@@ -15,6 +15,9 @@ _(this is the name of the df in the main code)_
 * hd : head-direction of animal in degrees
 * speed : speed of animal
 
+
+![image](https://user-images.githubusercontent.com/16649631/43050245-5eea9e2a-8dfd-11e8-91b7-523131494dee.png)
+
 The 'clusters' data frame contains data for each cluster and their spatial firing. Each row is a cluster. The columns are organized as follows:
 
 **spatial_firing**
@@ -32,6 +35,38 @@ _(this is the name of the df in the main code)_
 * position_y_pixels : y coordinate of position of animal in arena in pixels corresponding to each firing event from the exploration
 * hd : head-direction of animal in degrees corresponding to each firing event from the exploration
 * firing_maps : binned data array for each cluster with firing rate maps
+
+
+In the PostSorting main, parameters (such as pixel ratio and sampling rate) are initialized using the parameters class:
+
+`initialize_parameters(recording_to_process)`
+
+The spatial data frame is initialized and filled by extracting data from the Bonsai output file:
+
+`spatial_data = process_position_data(recording_to_process, session_type, prm)`
+
+Light pulses are loaded into arrays. It is also determined at what time point the opto stimulation started.
+
+`opto_on, opto_off, is_found = process_light_stimulation(recording_to_process, prm)`
+
+The Bonsai data is trimmed to start at the same time as the electrophysiology data. Data from before the first simultaneously recorded sync pulses is discarded. (See more detail on how it is synchronized and why [here]:(https://dsp.stackexchange.com/questions/50063/how-can-i-synchronize-signal-from-an-led-and-ttl-pulses-better)
+
+`synced_spatial_data = sync_data(recording_to_process, prm, spatial_data)`
+
+Firing times of clusters are loaded into the cluster data frame, where each cluster is one row.
+
+`spike_data = PostSorting.load_firing_data.create_firing_data_frame(recording_to_process, session_type, prm)`
+
+Spatial data is added to the spike data frame. For each firing time the corresponding location and head-direction is added.
+
+`spike_data_spatial = PostSorting.open_field_spatial_firing.process_spatial_firing(spike_data, synced_spatial_data)`
+
+Firing rate map arrays are calculated and added to the spike data frame.
+
+`position_heat_map, spatial_firing = PostSorting.open_field_firing_maps.make_firing_field_maps(synced_spatial_data, spike_data_spatial, prm)`
+
+
+
 
 
 

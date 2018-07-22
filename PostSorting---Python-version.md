@@ -49,7 +49,7 @@ Light pulses are loaded into arrays. It is also determined at what time point th
 
 `opto_on, opto_off, is_found = process_light_stimulation(recording_to_process, prm)`
 
-The Bonsai data is trimmed to start at the same time as the electrophysiology data. Data from before the first simultaneously recorded sync pulses is discarded. (See more detail on how it is synchronized and why [here]:(https://dsp.stackexchange.com/questions/50063/how-can-i-synchronize-signal-from-an-led-and-ttl-pulses-better)
+The Bonsai data is trimmed to start at the same time as the electrophysiology data. Data from before the first simultaneously recorded sync pulses is discarded. (See more detail on how it is synchronized and why [here](https://dsp.stackexchange.com/questions/50063/how-can-i-synchronize-signal-from-an-led-and-ttl-pulses-better)
 
 `synced_spatial_data = sync_data(recording_to_process, prm, spatial_data)`
 

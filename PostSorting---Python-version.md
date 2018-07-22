@@ -36,7 +36,7 @@ _(this is the name of the df in the main code)_
 * hd : head-direction of animal in degrees corresponding to each firing event from the exploration
 * firing_maps : binned data array for each cluster with firing rate maps
 
-
+***
 In the PostSorting main, parameters (such as pixel ratio and sampling rate) are initialized using the parameters class:
 
 `initialize_parameters(recording_to_process)`

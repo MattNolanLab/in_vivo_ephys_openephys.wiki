@@ -20,3 +20,5 @@ these are parameters that MountainSort needs, they will be copied into your reco
 
 list of recordings that failed
 
+
+![image](https://user-images.githubusercontent.com/16649631/43050836-5d067eb2-8e07-11e8-8e45-80811090c03c.png)

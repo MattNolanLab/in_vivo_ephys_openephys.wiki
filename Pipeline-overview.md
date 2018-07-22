@@ -9,6 +9,8 @@ Another option is to add a text file with a list of folders on the server that t
 
 (3) Matlab is called and post-processing is done. This makes plots of firing fields, light stimulation plots depending on the data, and saves the output on the lab's server based on a parameter file that's saved by the user in the original recording folder.
 
+![image](https://user-images.githubusercontent.com/16649631/43050846-7988ff56-8e07-11e8-8f01-3b96ffd6278c.png)
+
 
 
 

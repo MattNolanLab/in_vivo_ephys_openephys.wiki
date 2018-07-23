@@ -1,7 +1,9 @@
+## Introduction
 The Python version of the post-clustering analysis runs after MountainSort, and uses the Bonsai, OpenEphys, and MountainSort outputs to analyze the sorted data. This is currently implemented only for open field sessions. Two data frames are constructed, one for the session, and one for the clusters.
 
 New analysis code should be added in a way that uses these data frames. If analyses require access to raw data, then a processing step should be used to add the required data to the data frames. Results of subsequent analyses should be added into these data frames as new columns. For instance, if we implement calculating the grid score of cells, this should be a new column in the data frame that contains information on clusters. 
-***
+
+## Description of two main data frames
 The 'session' data frame contains processed data describing the position and head-direction of the animal. Each row is data from one session. The columns are organized as follows:
 
 **synced_spatial_data** 
@@ -15,21 +17,8 @@ _(this is the name of the df in the main code)_
 * hd : head-direction of animal in degrees
 * speed : speed of animal
 
-
-![image](https://user-images.githubusercontent.com/16649631/43050245-5eea9e2a-8dfd-11e8-91b7-523131494dee.png)
-
-### Example function to calculate speed
-
-Calculate array 'elapsed_time' from the time column of the position data frame:
-
-`elapsed_time = position_data['time_seconds'].diff()`
-
-Calculate distance traveled based on x and y position coordinates using Pythagorean theorem:
-
-`distance_travelled = np.sqrt(position_data['position_x'].diff().pow(2) + position_data['position_y'].diff().pow(2))`
-
-Calculate speed and add it to 'position_data' data frame by dividing distance traveled by elapsed time for each data point:
-`position_data['speed'] = distance_travelled / elapsed_time`
+`synced_spatial_data.head()`
+![image](https://user-images.githubusercontent.com/16649631/43079289-9a13ab22-8e84-11e8-9b57-80518fdfda63.png)
 
 ***
 
@@ -51,7 +40,13 @@ _(this is the name of the df in the main code)_
 * hd : head-direction of animal in degrees corresponding to each firing event from the exploration
 * firing_maps : binned data array for each cluster with firing rate maps
 
+`spike_data_spatial.head()`
+
+![image](https://user-images.githubusercontent.com/16649631/43079705-b854d6c8-8e85-11e8-949a-303653e65fbf.png)
+
 ***
+## More details on what happens in the main function and how the data frames are built
+
 In the PostSorting main, parameters (such as pixel ratio and sampling rate) are initialized using the parameters class:
 
 `initialize_parameters(recording_to_process)`
@@ -79,6 +74,22 @@ Spatial data is added to the spike data frame. For each firing time the correspo
 Firing rate map arrays are calculated and added to the spike data frame.
 
 `position_heat_map, spatial_firing = PostSorting.open_field_firing_maps.make_firing_field_maps(synced_spatial_data, spike_data_spatial, prm)`
+
+
+### Example function to calculate speed
+
+Calculate array 'elapsed_time' from the time column of the position data frame:
+
+`elapsed_time = position_data['time_seconds'].diff()`
+
+Calculate distance traveled based on x and y position coordinates using Pythagorean theorem:
+
+`distance_travelled = np.sqrt(position_data['position_x'].diff().pow(2) + position_data['position_y'].diff().pow(2))`
+
+Calculate speed and add it to 'position_data' data frame by dividing distance traveled by elapsed time for each data point:
+`position_data['speed'] = distance_travelled / elapsed_time`
+
+***
 
 
 

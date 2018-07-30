@@ -1,81 +1,75 @@
-# PostSorting Matlab version : Functions
+# PostSorting functions (Matlab)
 
 ### Mountainsort calls: 
 
 `function PostClusteringAuto(SortingComputer)` in PostClusteringAuto.m 
 
-### A list of called functions within PostClusteringAuto is listed below.
+### Called functions in PostClusteringAuto : 
 
-`find_input_parameters`
+find_input_parameters
 
-`get_acq_system_and_pixel_ratio`
+copy_mda_files_to_server
 
-`set_subplots_for_figure`
+get_acq_system_and_pixel_ratio
 
-`get_session_name`
+CreateFolders
 
-`get_position_data`
+set_subplots_for_figure
 
-`get_time_stamps_and_light_pulses`
+get_session_name - get session name from the directory name
 
-`get_spike_data`
+get_position_data
 
-`trim_spiking_data_to_length_of_original_data`
+get_time_stamps_and_light_pulses
 
-`get_real_time_timestamps_for_spikes`
+separate_tetrodes
 
-`remove_position_data_during_light_stimulation`
+get_spike_data
 
-`get_running_speed`
+trim_spiking_data_to_length_of_original_data
 
-`process_cell`
+get_real_time_timestamps_for_spikes
 
-`copy_snippet_data_to_server`
+remove_position_data_during_light_stimulation
 
-`copy_data_to_server`
+get_running_speed
 
-`try_to_copy_data`
+process_cell
 
+copy_snippet_data_to_server
 
-## find_input_parameters : 
+copy_data_to_server
 
-PostClusteringParams.txt is opened:
-
-   fid=fopen('home/nolanlab/PycharmProjects/in_vivo_ephys_openephys/PostClustering/PostClusteringParams.txt','r')
-
-Set output path:
-
-    outfile=strcat(char(params(2)),',',char(params(3)))
-
-Check whether position data exists and whether there is opto data 
-
-    OpenField=double(params(4)); % should be 1 if there is position data, else 0
-    Opto=double(params(5)); % should be 1 if there are 3msec opto-tagging pulses, else 0
+try_to_copy_data
 
 
-## get_acq_system_and_pixel_ratio : 
+# PostSorting functions (python)
 
 
-## set_subplots_for_figure : 
-Subplot locations for Figure 2 (?), these set the positions for each subplot in the final figures
+initialize_parameters
 
-inputs:
+process_position_data
 
-     fig_rows,fig_cols,waveplotstile,postile,ratemaptile,gridcortile,posmaptile,hdpolartile,postilerun,ratemaptilerun,gridcortilerun,posmaptilerun,optoplotstile,optotile,optohisttile,refractoryperiodtile,rasterplottile,thetacorrtile,speedtile
+process_light_stimulation
 
+fill_data_frame
 
-## get_position_data : 
+sync_data
 
-    [post,posx,posy,hd,HDint]= GetPosSyncedCorr(pname,pixel_ratio)
+output_cluster_scores
 
-Note: this is different based on HRB or GSQ : 
+make_plots
 
-                if any(size(dir('Tracking*'),1))%% if it's Klara's tracking file
-                    [post,posx,posy,hd,HDint]= GetPosSyncedCorr(pname,pixel_ratio);
-                elseif any(size(dir(posnameTiz),1))
-                    if GSQ==1%% bonsai George Square
-                        [post,posx,posy,hd,HDint]= GetPosSynced(pname,pixel_ratio);
-                    else
-                        [post,posx,posy,hd,HDint]= GetPosSyncedCorr(pname,pixel_ratio);
+create_folders_for_output
 
+post_process_recording
 
+make_plots
+
+make data frames : 
+
+PostSorting.load_firing_data.create_firing_data_frame
+
+PostSorting.open_field_spatial_firing.process_spatial_firing
+
+PostSorting.open_field_firing_maps.make_firing_field_maps

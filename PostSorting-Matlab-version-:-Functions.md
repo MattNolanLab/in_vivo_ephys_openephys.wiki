@@ -1,123 +1,81 @@
 # PostSorting Matlab version : Functions
 
-## Example on how inputs and outputs are described : 
-
-`[errormessage, sessionid] = get_session_name(SortingComputer)`
-
-Is equal to 
-
-`get_session_name`
-
-inputs = `SortingComputer`
-
-outputs = `errormessage, sessionid`
-
-## Functions in PostSorting (Matlab version)
-
-Mountainsort calls: 
+### Mountainsort calls: 
 
 `function PostClusteringAuto(SortingComputer)` in PostClusteringAuto.m 
 
-A list of called functions within this function is listed below.
-
-`PostClusteringAuto`
-
-inputs: `SortingComputer`
-
+### A list of called functions within PostClusteringAuto is listed below.
 
 `find_input_parameters`
 
-outputs: `errormessage, outfile, OpenField, Opto`
-
-
 `get_acq_system_and_pixel_ratio`
 
-outputs = `GSQ, Axona, pixel_ratio`
-
-
-`set_subplots_for_figure()`
-
-outputs = `fig_rows, fig_cols, waveplotstile, postile, ratemaptile, gridcortile, posmaptile, hdpolartile, postilerun, ratemaptilerun, gridcortilerun, posmaptilerun, optoplotstile, optotile, optohisttile, refractoryperiodtile, rasterplottile, thetacorrtile, speedtile`
-
+`set_subplots_for_figure`
 
 `get_session_name`
 
-inputs : `SortingComputer`
-
-outputs : `errormessage, sessionid`
-
-
 `get_position_data`
-
-inputs : `OpenField, Axona, GSQ, pixel_ratio`
-
-outputs : `errormessage,OpenField,post,posx,posy,hd,HDint`
-
 
 `get_time_stamps_and_light_pulses`
 
-inputs : `Opto `
+`get_spike_data`
 
-outputs : `errormessage, LEDons, LEDoffs, timestamps, Opto`
+`trim_spiking_data_to_length_of_original_data`
 
+`get_real_time_timestamps_for_spikes`
 
-[errormessage, spikeind, tetid, cluid, waveforms, numclu] = get_spike_data(separate_tetrodes, electrodes, SortingComputer)
+`remove_position_data_during_light_stimulation`
 
-inputs : `Opto `
+`get_running_speed`
 
-outputs : `errormessage, LEDons, LEDoffs, timestamps, Opto`
+`process_cell`
 
+`copy_snippet_data_to_server`
 
-[errormessage, tetid, cluid, waveforms, spikeind] = trim_spiking_data_to_length_of_original_data(tetid, spikeind, timestamps, cluid, waveforms, separate_tetrodes)
+`copy_data_to_server`
 
-inputs : `Opto `
-
-outputs : `errormessage, LEDons, LEDoffs, timestamps, Opto`
-
-
-[total_time, spiketimes] = get_real_time_timestamps_for_spikes(timestamps, spikeind);
-
-inputs : `Opto `
-
-outputs : `errormessage, LEDons, LEDoffs, timestamps, Opto`
+`try_to_copy_data`
 
 
-[posx, posy, hd, HDint, post] = remove_position_data_during_light_stimulation(OpenField, Opto, posx, posy, post, LEDons, hd, HDint)
+## find_input_parameters : 
 
-inputs : `Opto `
+PostClusteringParams.txt is opened:
 
-outputs : `errormessage, LEDons, LEDoffs, timestamps, Opto`
+   fid=fopen('home/nolanlab/PycharmProjects/in_vivo_ephys_openephys/PostClustering/PostClusteringParams.txt','r')
 
+Set output path:
 
-[errormessage, speed, posxrun, posyrun, postboundary, sampling_rate] = get_running_speed(OpenField, separate_tetrodes,posx,posy,post,pixel_ratio,speed_cut);
+    outfile=strcat(char(params(2)),',',char(params(3)))
 
-inputs : `Opto `
+Check whether position data exists and whether there is opto data 
 
-outputs : `errormessage, LEDons, LEDoffs, timestamps, Opto`
-
-
-process_cell(separate_tetrodes, i, spiketimes, cluid, tetid, waveforms,OpenField,postboundary,post,posx,posy,hd,posxrun,posyrun,speed, fig_rows, fig_cols, waveplotstile,total_time,rasterplottile,refractoryperiodtile, thetacorrtile,postile,pixel_ratio,ratemaptilerun,posmaptilerun, ratemaptile,posmaptile,postilerun,speed_cut,gridcortile,gridcortilerun, hdpolartile,speedtile,sampling_rate,Opto,LEDons,LEDoffs,optotile,GSQ, optohisttile,optoplotstile,sessionid,format)
-
-inputs : `Opto `
-
-outputs : `errormessage, LEDons, LEDoffs, timestamps, Opto`
+    OpenField=double(params(4)); % should be 1 if there is position data, else 0
+    Opto=double(params(5)); % should be 1 if there are 3msec opto-tagging pulses, else 0
 
 
-[errormessage] = copy_snippet_data_to_server(SortingComputer,separate_tetrodes,outfile);
-
-inputs : `Opto `
-
-outputs : `errormessage, LEDons, LEDoffs, timestamps, Opto`
+## get_acq_system_and_pixel_ratio : 
 
 
-[errormessage] = copy_data_to_server(SortingComputer, outfile);
+## set_subplots_for_figure : 
+Subplot locations for Figure 2 (?), these set the positions for each subplot in the final figures
 
-inputs : `Opto `
+inputs:
 
-outputs : `errormessage, LEDons, LEDoffs, timestamps, Opto`
+     fig_rows,fig_cols,waveplotstile,postile,ratemaptile,gridcortile,posmaptile,hdpolartile,postilerun,ratemaptilerun,gridcortilerun,posmaptilerun,optoplotstile,optotile,optohisttile,refractoryperiodtile,rasterplottile,thetacorrtile,speedtile
 
 
-[errormessage] = try_to_copy_data(outfile);
-inputs : `Opto `
+## get_position_data : 
 
-outputs : `errormessage, LEDons, LEDoffs, timestamps, Opto`
+    [post,posx,posy,hd,HDint]= GetPosSyncedCorr(pname,pixel_ratio)
+
+Note: this is different based on HRB or GSQ : 
+
+                if any(size(dir('Tracking*'),1))%% if it's Klara's tracking file
+                    [post,posx,posy,hd,HDint]= GetPosSyncedCorr(pname,pixel_ratio);
+                elseif any(size(dir(posnameTiz),1))
+                    if GSQ==1%% bonsai George Square
+                        [post,posx,posy,hd,HDint]= GetPosSynced(pname,pixel_ratio);
+                    else
+                        [post,posx,posy,hd,HDint]= GetPosSyncedCorr(pname,pixel_ratio);
+
+

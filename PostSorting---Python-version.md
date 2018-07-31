@@ -11,8 +11,8 @@ The 'session' data frame contains processed data describing the position and hea
 **synced_spatial_data** 
 _(this is the name of the df in the main code)_
 
-* synced_time : time in seconds, synchronized with the ephys data
-* position_x : x coordinate of position of animal in arena in cm
+* synced_time : vectors of time in seconds, synchronized with the ephys data
+* position_x : vectors of x coordinates of position of animal in arena in cm
 * position_y : y coordinate of position of animal in arena in cm
 * position_x_pixels : x coordinate of position of animal in arena in pixels
 * position_y_pixels : y coordinate of position of animal in arena in pixels

@@ -11,8 +11,8 @@ The 'session' data frame contains processed data describing the position and hea
 **synced_spatial_data** 
 _(this is the name of the df in the main code)_
 
-* synced_time : vectors of time in seconds, synchronized with the ephys data
-* position_x : vectors of x coordinates of position of animal in arena in cm
+* synced_time : arrays of time in seconds, synchronized with the ephys data
+* position_x : arrays of x coordinates of position of animal in arena in cm
 * position_y : y coordinate of position of animal in arena in cm
 * position_x_pixels : x coordinate of position of animal in arena in pixels
 * position_y_pixels : y coordinate of position of animal in arena in pixels
@@ -47,7 +47,8 @@ _(this is the name of the df in the main code)_
 ![image](https://user-images.githubusercontent.com/16649631/43079705-b854d6c8-8e85-11e8-949a-303653e65fbf.png)
 
 ***
-## More details on what happens in the main function and how the data frames are built
+## post_process_recording
+The following section will detail what happens in each line of the part of the code that calls analyses that initialize and fill the data frames described above.
 
 In the PostSorting main, parameters (such as pixel ratio and sampling rate) are initialized using the parameters class:
 

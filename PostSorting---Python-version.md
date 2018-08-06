@@ -16,7 +16,7 @@ _(this is the name of the df in the main code)_
 * position_y : y coordinate of position of animal in arena in cm
 * position_x_pixels : x coordinate of position of animal in arena in pixels
 * position_y_pixels : y coordinate of position of animal in arena in pixels
-* hd : head-direction of animal in degrees
+* hd : head-direction of animal in degrees [-180;180]
 * speed : speed of animal
 
 `synced_spatial_data.head()`
@@ -39,7 +39,7 @@ _(this is the name of the df in the main code)_
 * position_y : y coordinate of position of animal in arena in cm corresponding to each firing event from the exploration
 * position_x_pixels : x coordinate of position of animal in arena in pixels corresponding to each firing event from the exploration
 * position_y_pixels : y coordinate of position of animal in arena in pixels corresponding to each firing event from the exploration
-* hd : head-direction of animal in degrees corresponding to each firing event from the exploration
+* hd : head-direction of animal in degrees corresponding to each firing event from the exploration [-180;180]
 * firing_maps : binned data array for each cluster with firing rate maps
 
 `spike_data_spatial.head()`

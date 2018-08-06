@@ -41,6 +41,7 @@ _(this is the name of the df in the main code)_
 * position_y_pixels : y coordinate of position of animal in arena in pixels corresponding to each firing event from the exploration
 * hd : head-direction of animal in degrees corresponding to each firing event from the exploration [-180;180]
 * firing_maps : binned data array for each cluster with firing rate maps
+* hd_spike_histogram : polar histogram of HD when the cell fired. For each degree the number of events are counted and then smoothing is done on this data by adding the values up in a (23 degree) rolling window. For each degree between 0 and 360 the number of events between n-window and n+window is added up. These numbers are only possible in interpret relative to each other or to the histogram of the HD data from the whole session.
 
 `spike_data_spatial.head()`
 

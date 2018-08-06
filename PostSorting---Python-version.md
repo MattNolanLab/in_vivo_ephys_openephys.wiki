@@ -44,7 +44,9 @@ _(this is the name of the df in the main code)_
 * hd_spike_histogram : polar histogram of HD when the cell fired. For each degree the number of events are counted and then smoothing is done on this data by adding the values up in a (23 degree) rolling window. For each degree between 0 and 360 the number of events between n-window and n+window is added up. This histogram is then divided by the histogram obtained from all the HD data from the session divided by the sampling rate.
 `spike_histogram = spike_histogram_hd/(hd_histogram_session/ephys_sampling_rate)`
 
-This is then normalized on the plot hd_hist*(max(hd_hist_cluster))/max(hd_hist)) is plotted. _We should discuss whether this is a good way, it does not make a lot of sense to me. It is now exactly as in the MATLAB version._
+This is then normalized on the plot hd_hist*(max(hd_hist_cluster))/max(hd_hist)) is plotted. 
+
+_We should discuss whether this is a good way, it does not make a lot of sense to me. It is now exactly as in the MATLAB version._
 
 `spike_data_spatial.head()`
 

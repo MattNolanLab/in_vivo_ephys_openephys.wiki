@@ -35,4 +35,4 @@ _(this is the name of the df in the main code)_
 * cluster_id : id of cluster within session (1 - number of clusters)
 * tetrode : id of tetrode within session (1 - 4)
 * primary_channel : channel where the event was detected on (1 - 4)
-* firing_times : array of all firing event times that belong to cluster from the open field exploration (in sampling points)
+* firing_times : array of all firing event times that belong to cluster from the vr (in sampling points)

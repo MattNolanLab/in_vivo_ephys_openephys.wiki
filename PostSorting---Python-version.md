@@ -50,7 +50,6 @@ _We should discuss whether this is a good way, it does not make a lot of sense t
 * firing_fields : lists of indices that belong to an individual firing field detected. One cluster can have multiple lists. (Indices correspond to the firing rate map.)
 For example on this image, the yellow circles represent the local maximum that the algorithm found and then all the blue parts around them were taken for that particular firing field. This cluster will have four lists added to its firing fields.
 
-* masked_rate_maps : 2d arrays for each cluster where identified firing fields are marked
 
 ![image](https://user-images.githubusercontent.com/16649631/43839928-480eb3c2-9b17-11e8-96a4-f2da8b4de1c6.png)
 

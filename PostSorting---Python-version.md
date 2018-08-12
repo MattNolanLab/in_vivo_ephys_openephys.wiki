@@ -53,6 +53,12 @@ For example on this image, the yellow circles represent the local maximum that t
 
 ![image](https://user-images.githubusercontent.com/16649631/43839928-480eb3c2-9b17-11e8-96a4-f2da8b4de1c6.png)
 
+* max_firing_rate : the highest among the firing rates of the bins of the rate map (Hz)
+
+* max_firing_rate_hd : the highest among the firing rates of angles of the polar histogram (Hz)
+
+* preferred_HD : the head-direction angle where the cell fires the most (highest rate), degrees
+
 `spike_data_spatial.head()`
 
 ![image](https://user-images.githubusercontent.com/16649631/43079705-b854d6c8-8e85-11e8-949a-303653e65fbf.png)

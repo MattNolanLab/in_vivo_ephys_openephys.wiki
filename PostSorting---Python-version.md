@@ -34,6 +34,8 @@ _(this is the name of the df in the main code)_
 * tetrode : id of tetrode within session (1 - 4)
 * primary_channel : channel where the event was detected on (1 - 4)
 * firing_times : array of all firing event times that belong to cluster from the open field exploration (in sampling points)
+* number_of_spikes : total number of spikes in session excluding opto tagging part
+* mean_firing_rate : total number of spikes / total time exclding opto tagging data [Hz]
 * firing_times_opto : array of firing events from the opto tagging part of the recording (in sampling points)
 * position_x : x coordinate of position of animal in arena in cm corresponding to each firing event from the exploration
 * position_y : y coordinate of position of animal in arena in cm corresponding to each firing event from the exploration

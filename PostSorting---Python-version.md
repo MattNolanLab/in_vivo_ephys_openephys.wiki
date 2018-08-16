@@ -61,6 +61,20 @@ For example on this image, the yellow circles represent the local maximum that t
 
 * preferred_HD : the head-direction angle where the cell fires the most (highest rate), degrees
 
+* hd_score : score between 0 and 1. The higher the score, the more head-direction specific the cell is.
+
+`        dy = np.sin(angles_rad)`
+        `dx = np.cos(angles_rad)`
+
+        `totx = sum(dx * hd_hist)/sum(hd_hist)`
+        `toty = sum(dy * hd_hist)/sum(hd_hist)`
+        `r = np.sqrt(totx*totx + toty*toty)`
+        `hd_scores.append(r)`
+
+* hd_p : result of two-sample Kuiper test on the distribution of hd from the whole session and the distribution of hd when the cell fired. The probability of obtaining two samples this different from the same distribution.
+
+*hd_stat : the raw test statistic from the Kuiper test described above
+
 `spike_data_spatial.head()`
 
 ![image](https://user-images.githubusercontent.com/16649631/43079705-b854d6c8-8e85-11e8-949a-303653e65fbf.png)

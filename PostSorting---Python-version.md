@@ -57,7 +57,9 @@ For example on this image, the yellow circles represent the local maximum that t
 
 * field_hd_p : Kuiper p values corresponding to the head-direction histograms of each field
 * field_stat : Kuiper raw statistic corresponding to the head-direction histograms of each field
-
+* field_max_rate : maximum firing rate in field
+* field_preferred_hd : preferred head-direction in field
+* field_hd_score : hd score in field (see hd score definition above)
 
 ![image](https://user-images.githubusercontent.com/16649631/43839928-480eb3c2-9b17-11e8-96a4-f2da8b4de1c6.png)
 

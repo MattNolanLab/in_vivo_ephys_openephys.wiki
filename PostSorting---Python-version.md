@@ -60,6 +60,7 @@ For example on this image, the yellow circles represent the local maximum that t
 * field_hd_max_rate : maximum firing rate in field
 * field_preferred_hd : preferred head-direction in field
 * field_hd_score : hd score in field (see hd score definition above)
+* field_max_firing_rate : max firing rate in given field among rate bins
 
 ![image](https://user-images.githubusercontent.com/16649631/43839928-480eb3c2-9b17-11e8-96a4-f2da8b4de1c6.png)
 

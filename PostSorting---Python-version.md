@@ -55,6 +55,9 @@ For example on this image, the yellow circles represent the local maximum that t
 * firing_fields_hd_session : head-direction histograms that correspond to firing fields (each cluster has a list) - so this data is only from when the animal was in the given field
 * firing_fields_hd_cluster : head-direction histograms that correspond to firing fields when the cell fired - this data is from when the animal was in the field AND the cell fired
 
+* field_hd_p : Kuiper p values corresponding to the head-direction histograms of each field
+* field_stat : Kuiper raw statistic corresponding to the head-direction histograms of each field
+
 
 ![image](https://user-images.githubusercontent.com/16649631/43839928-480eb3c2-9b17-11e8-96a4-f2da8b4de1c6.png)
 

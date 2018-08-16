@@ -52,6 +52,9 @@ _We should discuss whether this is a good way, it does not make a lot of sense t
 * firing_fields : lists of indices that belong to an individual firing field detected. One cluster can have multiple lists. (Indices correspond to the firing rate map.)
 For example on this image, the yellow circles represent the local maximum that the algorithm found and then all the blue parts around them were taken for that particular firing field. This cluster will have four lists added to its firing fields.
 
+* firing_fields_hd_session : head-direction histograms that correspond to firing fields (each cluster has a list) - so this data is only from when the animal was in the given field
+* firing_fields_hd_cluster : head-direction histograms that correspond to firing fields when the cell fired - this data is from when the animal was in the field AND the cell fired
+
 
 ![image](https://user-images.githubusercontent.com/16649631/43839928-480eb3c2-9b17-11e8-96a4-f2da8b4de1c6.png)
 

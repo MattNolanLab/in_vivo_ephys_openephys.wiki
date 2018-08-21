@@ -27,3 +27,7 @@ Python 3.5.1 |Anaconda 4.0.0 (64-bit)
 
 # Matlab
 R2016b
+
+# R
+3.3.1 (2016-06-21)
+packages: cellranger, tidyverse, circular

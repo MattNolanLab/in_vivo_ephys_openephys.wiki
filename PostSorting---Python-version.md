@@ -85,7 +85,9 @@ For example on this image, the yellow circles represent the local maximum that t
 * hd_p : result of two-sample Kuiper test on the distribution of hd from the whole session and the distribution of hd when the cell fired. The probability of obtaining two samples this different from the same distribution.
 
 * hd_stat : the raw test statistic from the Kuiper test described above
-
+# missing values here - add R output
+Statistics are calculated in R
+* watson_test_hd
 `spike_data_spatial.head()`
 
 ![image](https://user-images.githubusercontent.com/16649631/43079705-b854d6c8-8e85-11e8-949a-303653e65fbf.png)

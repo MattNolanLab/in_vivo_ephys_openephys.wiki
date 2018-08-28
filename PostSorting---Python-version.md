@@ -85,9 +85,22 @@ For example on this image, the yellow circles represent the local maximum that t
 * hd_p : result of two-sample Kuiper test on the distribution of hd from the whole session and the distribution of hd when the cell fired. The probability of obtaining two samples this different from the same distribution.
 
 * hd_stat : the raw test statistic from the Kuiper test described above
-# missing values here - add R output
-Statistics are calculated in R
-* watson_test_hd
+
+### Circular statistics are done in R using the circular.r package 
+
+(documentation: https://cran.r-project.org/web/packages/circular/circular.pdf)
+
+* watson_test_hd - stats restuls of two sample Watson test comparing distribution of HD from the whole session to the HD when the cell fired. p value ranged can be inferred from stats
+https://github.com/MattNolanLab/in_vivo_ephys_openephys/blob/add_python_post_clustering/PostSorting/process_fields.r
+
+* kuiper_cluster - one sample Kuiper test stats for HD when the cell fired
+
+* kuiper_session - one sample Kuiper test stats for HD from the whole session
+
+* watson_cluster - one sample Watson test stats for HD when the cell fired
+
+* watson_session - one sample Watson test stats for HD for the whole session
+
 `spike_data_spatial.head()`
 
 ![image](https://user-images.githubusercontent.com/16649631/43079705-b854d6c8-8e85-11e8-949a-303653e65fbf.png)

@@ -38,8 +38,6 @@ six==1.10.0
 unity-lens-photos==1.0
 
 alabaster==0.7.7
-anaconda-client==1.4.0
-anaconda-navigator==1.1.1
 argcomplete==1.0.0
 astropy==3.0.4
 Babel==2.2.0

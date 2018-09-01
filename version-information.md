@@ -25,7 +25,17 @@ command to get information: `lsb_release -a`
 # Python
 Python 3.5.1 |Anaconda 4.0.0 (64-bit)
 
-Python package versions (pip freeze result, not all of these are needed)
+Python package versions (pip freeze result)
+
+adium-theme-ubuntu==0.3.4
+matlabengineforpython===R2016b
+numpy==1.15.0
+pandas==0.23.3
+python-dateutil==2.7.3
+pytz==2018.5
+scour==0.32
+six==1.10.0
+unity-lens-photos==1.0
 
 alabaster==0.7.7
 anaconda-client==1.4.0
@@ -110,11 +120,9 @@ nose==1.3.7
 notebook==4.2.0
 numba==0.35.0
 numexpr==2.5
-numpy==1.10.4
 odo==0.4.2
 openpyxl==2.3.2
 Orange==3.3.1.dev0+5d39ea2
-pandas==0.18.0
 partd==0.3.2
 path.py==0.0.0
 patsy==0.4.0
@@ -143,8 +151,6 @@ pytest-astropy==0.4.0
 pytest-doctestplus==0.1.3
 pytest-openfiles==0.3.0
 pytest-remotedata==0.3.0
-python-dateutil==2.5.1
-pytz==2016.2
 pywin32==220
 PyYAML==3.11
 pyzmq==15.2.0
@@ -162,7 +168,6 @@ scikit-learn==0.17.1
 scipy==0.17.0
 simplegeneric==0.8.1
 singledispatch==3.4.0.3
-six==1.10.0
 snowballstemmer==1.2.1
 sockjs-tornado==1.0.1
 Sphinx==1.3.1

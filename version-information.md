@@ -26,6 +26,7 @@ command to get information: `lsb_release -a`
 Python 3.5.1 |Anaconda 4.0.0 (64-bit)
 
 Python package versions (pip freeze result, not all of these are needed)
+
 alabaster==0.7.7
 anaconda-client==1.4.0
 anaconda-navigator==1.1.1

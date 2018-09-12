@@ -36,7 +36,9 @@ _(this is the name of the df in the main code)_
 * tetrode : id of tetrode within session (1 - 4)
 * primary_channel : channel where the event was detected on (1 - 4)
 * firing_times : array of all firing event times that belong to cluster from the vr (in sampling points)
-
+* x_position_cm : array of position in cm corresponding with firing event times
+* trial_numbers : array of position in cm corresponding with firing event times
+* trial_types : array of position in cm corresponding with firing event times
 
 ## spatial data
 
@@ -98,3 +100,19 @@ _pin 1 high and pin 2 high = probe_
             trial_type[point] = 1
         if second[0,point] > 2 and first[0,point] > 2: # if probe
             trial_type[point] = 2
+
+
+## Spike data
+
+* x_position_cm : array of position in cm corresponding with firing event times
+
+firing times for each cluster is extracted: 
+
+    cluster_firing_indices = spike_data.firing_times[cluster_index]
+
+Then corresponding indices are found in spatial data
+
+    spike_data.x_position_cm[cluster_index] = spatial_data.x_position_cm[cluster_firing_indices].values
+    spike_data.trial_number[cluster_index] = spatial_data.trial_number[cluster_firing_indices].values
+    spike_data.trial_type[cluster_index] = spatial_data.trial_type[cluster_firing_indices].values
+

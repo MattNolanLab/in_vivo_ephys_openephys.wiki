@@ -7,8 +7,8 @@ Specific parameters need to be set for the vr analysis environment.
 
 * **stop_threshold** this is the value in which the animals speed has to drop below for a stop to be extracted (<0.7 cm/second)
 * **movement_channel** this is the pin on the DAQ which has the movement of the animal along the track : prm.set_movement_channel('100_ADC2.continuous')
-* **first_trial_channel** this is the first pin on the DAQ which has the trial type information 
-* **second_trial_channel** this is the first pin on the DAQ which has the trial type information 
+* **first_trial_channel** this is the first pin on the DAQ which has the trial type information : prm.set_first_trial_channel('100_ADC4.continuous')
+* **second_trial_channel** this is the first pin on the DAQ which has the trial type information : prm.set_second_trial_channel('100_ADC5.continuous')
 
 
 ## Structure of dataframes
@@ -66,3 +66,35 @@ Then, recorded track length is divided by the track length in cm to obtain the u
 Location in cm is then calculated :
 
     location_in_cm = (recorded_location - recorded_startpoint) / distance_unit
+
+* trial_number : arrays of the current trial number, synchronized with the ephys data
+
+Trial number is calculated from location_in_cm (to be same size as location_in_cm):
+
+    new_trial_indices = np.where(location_diff < -150) # return indices where has restarted track location
+    unique_trials = np.arange(1, len(new_trial_indices), 1) 
+
+    for icount,i in enumerate(unique_trials):
+        trial_start_indices = new_trial_indices[icount]
+        next_trial_indices = new_trial_indices[icount+1]
+        trials[trial_start_indices:next_trial_indices] = i
+
+* trial_type : arrays of the current trial type (beaconed, non beaconed, probe), synchronized with the ephys data
+
+Trial type is represented with two DAQ pins. Logic:
+
+_pin 1 low and pin 2 low = beaconed_
+
+_pin 1 high and pin 2 low = non-beaconed_
+
+_pin 1 high and pin 2 high = probe_
+
+
+    trial_type = np.zeros((first.shape[1]))
+    for point,p in enumerate(trial_type):
+        if second[0,point] < 2 and first[0,point] < 2: # if beaconed
+            trial_type[point] = 0
+        if second[0,point] > 2 and first[0,point] < 2: # if non beaconed
+            trial_type[point] = 1
+        if second[0,point] > 2 and first[0,point] > 2: # if probe
+            trial_type[point] = 2

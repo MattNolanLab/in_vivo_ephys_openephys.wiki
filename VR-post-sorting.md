@@ -36,3 +36,37 @@ _(this is the name of the df in the main code)_
 * tetrode : id of tetrode within session (1 - 4)
 * primary_channel : channel where the event was detected on (1 - 4)
 * firing_times : array of all firing event times that belong to cluster from the vr (in sampling points)
+
+
+## spatial data
+
+* time_ms : arrays of time in seconds, synchronized with the ephys data
+
+Sampling rate of data is 30kS/second : time is calculated by dividing the index of the data frame (sampling points) by 30. 
+
+    position_data['time_ms'] = position_data['x_position_cm'].index/30 # convert sampling rate to time (ms) by dividing by 30
+
+* position_cm : arrays of x coordinates of position of animal in virtual track in cm, synchronized with the ephys data
+
+Raw position is in 100_ADC2.continuous. This channel is set in parameters:
+
+    prm.set_movement_channel('100_ADC2.continuous')
+
+Raw position is loaded:
+
+    file_path = recording_folder + '/' + prm.get_movement_channel()
+    recorded_location = open_ephys_IO.get_data_continuous(prm, file_path)
+
+Raw position is converted to cm. First, min and max of recorded location values are found, and the track length:
+
+    recorded_startpoint = min(recorded_location)
+    recorded_endpoint = max(recorded_location)
+    recorded_track_length = recorded_endpoint - recorded_startpoint
+
+Then, recorded track length is divided by the track length in cm to obtain the unit of recorded track length that represents 1 cm:
+
+    distance_unit = recorded_track_length/prm.get_track_length()  # Obtain distance unit (cm) by dividing recorded track length to actual track length
+
+Location in cm is then calculated :
+
+    location_in_cm = (recorded_location - recorded_startpoint) / distance_unit

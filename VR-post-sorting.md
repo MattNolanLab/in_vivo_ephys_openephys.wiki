@@ -6,7 +6,7 @@ Specific parameters need to be set for the vr analysis environment.
 
 
 * **stop_threshold** this is the value in which the animals speed has to drop below for a stop to be extracted (<0.7 cm/second)
-* **movement_channel** this is the pin on the DAQ which has the movement of the animal along the track
+* **movement_channel** this is the pin on the DAQ which has the movement of the animal along the track : prm.set_movement_channel('100_ADC2.continuous')
 * **first_trial_channel** this is the first pin on the DAQ which has the trial type information 
 * **second_trial_channel** this is the first pin on the DAQ which has the trial type information 
 
@@ -47,10 +47,6 @@ Sampling rate of data is 30kS/second : time is calculated by dividing the index 
     position_data['time_ms'] = position_data['x_position_cm'].index/30 # convert sampling rate to time (ms) by dividing by 30
 
 * position_cm : arrays of x coordinates of position of animal in virtual track in cm, synchronized with the ephys data
-
-Raw position is in 100_ADC2.continuous. This channel is set in parameters:
-
-    prm.set_movement_channel('100_ADC2.continuous')
 
 Raw position is loaded:
 

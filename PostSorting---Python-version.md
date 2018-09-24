@@ -51,6 +51,10 @@ _(this is the name of the df in the main code)_
 This is then normalized on the plot hd_hist*(max(hd_hist_cluster))/max(hd_hist)) is plotted. 
 
 _We should discuss whether this is a good way, it does not make a lot of sense to me. It is now exactly as in the MATLAB version._
+
+* rate_map_autocorrelogram - autocorrelogram of rate map. This is obtained by shifting the rate map along x and y axes into every possible overlapping position. Correlation is calculated for all these overlaps. The autocorrelogam is needed for grid cells analyses.
+![image](https://user-images.githubusercontent.com/16649631/45949166-da48e000-bff2-11e8-864d-1d8a7a3987d4.png)
+
 * firing_fields : lists of indices that belong to an individual firing field detected. One cluster can have multiple lists. (Indices correspond to the firing rate map.)
 For example on this image, the yellow circles represent the local maximum that the algorithm found and then all the blue parts around them were taken for that particular firing field. This cluster will have four lists added to its firing fields.
 
@@ -101,9 +105,6 @@ https://github.com/MattNolanLab/in_vivo_ephys_openephys/blob/add_python_post_clu
 
 * watson_session - one sample Watson test stats for HD for the whole session
 
-
-* rate_map_autocorrelogram - autocorrelogram of rate map. This is obtained by shifting the rate map along x and y axes into every possible overlapping position. Correlation is calculated for all these overlaps. The autocorrelogam is needed for grid cells analyses.
-![image](https://user-images.githubusercontent.com/16649631/45949166-da48e000-bff2-11e8-864d-1d8a7a3987d4.png)
 
 `spike_data_spatial.head()`
 

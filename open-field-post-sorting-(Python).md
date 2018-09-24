@@ -53,7 +53,7 @@ This is then normalized on the plot hd_hist*(max(hd_hist_cluster))/max(hd_hist))
 
 ![m5_2018-03-06_15-34-44_of_hd_polar_5](https://user-images.githubusercontent.com/16649631/45949485-f0a36b80-bff3-11e8-9505-c84361b784f2.png)
 
-* rate_map_autocorrelogram - autocorrelogram of rate map. This is obtained by shifting the rate map along x and y axes into every possible overlapping position. Correlation is calculated for all these overlaps. The autocorrelogam is needed for grid cells analyses.
+* rate_map_autocorrelogram : autocorrelogram of rate map. This is obtained by shifting the rate map along x and y axes into every possible overlapping position. Correlation is calculated for all these overlaps. The autocorrelogam is needed for grid cells analyses.
 ![image](https://user-images.githubusercontent.com/16649631/45949166-da48e000-bff2-11e8-864d-1d8a7a3987d4.png)
 
 * firing_fields : lists of indices that belong to an individual firing field detected. One cluster can have multiple lists. (Indices correspond to the firing rate map.)

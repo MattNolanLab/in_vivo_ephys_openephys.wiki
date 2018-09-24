@@ -101,6 +101,10 @@ https://github.com/MattNolanLab/in_vivo_ephys_openephys/blob/add_python_post_clu
 
 * watson_session - one sample Watson test stats for HD for the whole session
 
+
+* rate_map_autocorrelogram - autocorrelogram of rate map. This is obtained by shifting the rate map along x and y axes into every possible overlapping position. Correlation is calculated for all these overlaps. The autocorrelogam is needed for grid cells analyses.
+![image](https://user-images.githubusercontent.com/16649631/45949166-da48e000-bff2-11e8-864d-1d8a7a3987d4.png)
+
 `spike_data_spatial.head()`
 
 ![image](https://user-images.githubusercontent.com/16649631/43079705-b854d6c8-8e85-11e8-949a-303653e65fbf.png)

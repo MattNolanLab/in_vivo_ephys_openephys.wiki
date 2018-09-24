@@ -44,13 +44,14 @@ _(this is the name of the df in the main code)_
 * position_x_pixels : x coordinate of position of animal in arena in pixels corresponding to each firing event from the exploration
 * position_y_pixels : y coordinate of position of animal in arena in pixels corresponding to each firing event from the exploration
 * hd : head-direction of animal in degrees corresponding to each firing event from the exploration [-180;180]
-* firing_maps : binned data array for each cluster with firing rate maps
+* firing_maps : binned data array for each cluster with firing rate maps. The firing rate map is calculated by summing the number of spikes in each location and dividing that by the time the animal spent there and then smoothing the surface with a Gaussian centered on each location bin (Leutgeb et al. 2007).
+![m5_2018-03-06_15-34-44_of_rate_map_6 0](https://user-images.githubusercontent.com/16649631/45949337-7d015e80-bff3-11e8-8db7-2f9c75ee948d.png)
 * hd_spike_histogram : polar histogram of HD when the cell fired. For each degree the number of events are counted and then smoothing is done on this data by adding the values up in a (23 degree) rolling window. For each degree between 0 and 360 the number of events between n-window and n+window is added up. This histogram is then divided by the histogram obtained from all the HD data from the session divided by the sampling rate.
 `spike_histogram = spike_histogram_hd/(hd_histogram_session/ephys_sampling_rate)`
 
 This is then normalized on the plot hd_hist*(max(hd_hist_cluster))/max(hd_hist)) is plotted. 
 
-_We should discuss whether this is a good way, it does not make a lot of sense to me. It is now exactly as in the MATLAB version._
+![m5_2018-03-06_15-34-44_of_hd_polar_5](https://user-images.githubusercontent.com/16649631/45949485-f0a36b80-bff3-11e8-9505-c84361b784f2.png)
 
 * rate_map_autocorrelogram - autocorrelogram of rate map. This is obtained by shifting the rate map along x and y axes into every possible overlapping position. Correlation is calculated for all these overlaps. The autocorrelogam is needed for grid cells analyses.
 ![image](https://user-images.githubusercontent.com/16649631/45949166-da48e000-bff2-11e8-864d-1d8a7a3987d4.png)

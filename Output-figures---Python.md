@@ -1,1 +1,11 @@
-add figures and details here
+![m5_2018-03-06_15-34-44_of_4_speed_histogram](https://user-images.githubusercontent.com/16649631/47219069-aa002180-d3a5-11e8-9d89-5088da63dc14.png)
+![m5_2018-03-06_15-34-44_of_4_spike_histogram](https://user-images.githubusercontent.com/16649631/47219070-aa002180-d3a5-11e8-83e0-5c5ea5389681.png)
+![m5_2018-03-06_15-34-44_of_4_waveforms](https://user-images.githubusercontent.com/16649631/47219071-aa002180-d3a5-11e8-9724-6f43c6563241.png)
+![m5_2018-03-06_15-34-44_of_4_autocorrelogram_10ms](https://user-images.githubusercontent.com/16649631/47219072-aa002180-d3a5-11e8-8c79-5a6a405d341a.png)
+![m5_2018-03-06_15-34-44_of_4_autocorrelogram_250ms](https://user-images.githubusercontent.com/16649631/47219075-aa98b800-d3a5-11e8-9313-2a2db02d2294.png)
+![m5_2018-03-06_15-34-44_of_6 0_spikes_on_trajectory](https://user-images.githubusercontent.com/16649631/47219093-bbe1c480-d3a5-11e8-9f53-b84f6ffd3107.png)
+![m5_2018-03-06_15-34-44_of_hd_map_6 0](https://user-images.githubusercontent.com/16649631/47219100-c13f0f00-d3a5-11e8-8b94-bd0674889efe.png)
+![m5_2018-03-06_15-34-44_of_hd_polar_6 0](https://user-images.githubusercontent.com/16649631/47219105-c56b2c80-d3a5-11e8-8bdf-c983734c1b91.png)
+![m5_2018-03-06_15-34-44_of_rate_map_autocorrelogram_5](https://user-images.githubusercontent.com/16649631/47219114-cac87700-d3a5-11e8-8588-91b1608e34f8.png)
+![m5_2018-03-06_15-34-44_of_rate_map_6 0](https://user-images.githubusercontent.com/16649631/47219123-cf8d2b00-d3a5-11e8-8710-69e9cb010794.png)
+![heatmap](https://user-images.githubusercontent.com/16649631/47219127-d3b94880-d3a5-11e8-9724-f2da38868616.png)

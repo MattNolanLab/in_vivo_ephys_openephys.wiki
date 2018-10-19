@@ -70,6 +70,8 @@ For example on this image, the yellow circles represent the local maximum that t
 * field_max_firing_rate : max firing rate in given field among rate bins
 * number_of_spikes_in_fields : for each cluster where fields were detected, this contains the list of number of spikes for each field
 * time_spent_in_fields_sampling_points : number of sampling points the animal spent in a firing field, this corresponds to number_of_spikes_in_fields
+* spike_times_in_fields : list of firing times of spikes for each field of each cluster
+* times_in_session_fields : time stamps when the mouse was in the field for each field
 
 ![image](https://user-images.githubusercontent.com/16649631/43839928-480eb3c2-9b17-11e8-96a4-f2da8b4de1c6.png)
 

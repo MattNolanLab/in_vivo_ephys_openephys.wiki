@@ -4,7 +4,7 @@ Figures will be generated for each cluster identified that passes curation.
 
 **For all data types, Python will plot:**
 
-(1) Waveforms - 50 example waveforms from the cluster are plotted (grey) for each channel on the tetrode on which the event was detected, with an average waveform overlaid (red). The x axis represents number of data samples (30k/sec), and the y axis shows change in voltage in millivolts (mV).
+(1) Waveforms - 50 example waveforms from the cluster are plotted (grey) for each channel on the tetrode on which the event was detected, with an average waveform overlaid (red). The x axis represents number of data samples (30k/sec), and the y axis shows change in voltage in microvolts.
 ![m5_2018-03-06_15-34-44_of_4_waveforms](https://user-images.githubusercontent.com/16649631/47219071-aa002180-d3a5-11e8-9724-6f43c6563241.png)
 (2) 2 autocorrelograms - the first shows time between -10 and 10 milliseconds, the second shows between -250 and 250.
 ![m5_2018-03-06_15-34-44_of_4_autocorrelogram_10ms](https://user-images.githubusercontent.com/16649631/47219072-aa002180-d3a5-11e8-8c79-5a6a405d341a.png)

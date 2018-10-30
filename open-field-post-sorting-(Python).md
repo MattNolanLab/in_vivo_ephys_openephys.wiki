@@ -95,6 +95,10 @@ For example on this image, the yellow circles represent the local maximum that t
 
 * hd_stat : the raw test statistic from the Kuiper test described above
 
+* hd_correlation_first_vs_second_half : Pearson correlation coefficient calculated from correlating normalized histograms of head-directions from the first and second half of the session
+
+* hd_correlation_first_vs_second_half_p : corresponding p value for correlation
+
 ### Circular statistics are done in R using the circular.r package 
 
 (documentation: https://cran.r-project.org/web/packages/circular/circular.pdf)

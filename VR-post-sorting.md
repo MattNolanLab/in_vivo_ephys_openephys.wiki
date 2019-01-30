@@ -45,9 +45,11 @@ _(this is the name of the df in the main code)_
 
 plots per cluster (curated)
 
+### Firing properties of each cluster
+
 (1) Waveforms - 50 example waveforms from the cluster are plotted (grey) for each channel on the tetrode on which the event was detected, with an average waveform overlaid (red). The x axis represents number of data samples (30k/sec), and the y axis shows change in voltage in mV.
 
-![m5_2018-03-06_15-34-44_of_4_waveforms](https://user-images.githubusercontent.com/16649631/47219071-aa002180-d3a5-11e8-9724-6f43c6563241.png)
+![m1_d27_2018-10-05_11-17-55_11_waveforms](https://user-images.githubusercontent.com/6987144/51979532-48138580-2485-11e9-83a2-d1100641d4f3.png)
 
 (2) 2 autocorrelograms - the first shows time between -10 and 10 milliseconds, the second shows between -250 and 250.
 
@@ -58,4 +60,21 @@ plots per cluster (curated)
 
 ![m5_2018-03-06_15-34-44_of_4_spike_histogram](https://user-images.githubusercontent.com/16649631/47219070-aa002180-d3a5-11e8-83e0-5c5ea5389681.png)
 
+### Spatial firing properties of each cluster in the VR
 
+
+(4) Spike rasters
+
+![m1_d27_2018-10-05_11-17-55_track_firing_cluster_26_all](https://user-images.githubusercontent.com/6987144/51979814-046d4b80-2486-11e9-8729-5cf2ccba6f31.png)
+
+
+(5) Spike rate vs location
+
+![m1_d27_2018-10-05_11-17-55rate_map_cluster_26](https://user-images.githubusercontent.com/6987144/51979832-12bb6780-2486-11e9-9054-1418c3b1dc9e.png)
+
+### Behaviour plots
+
+
+(6) Stop raster
+
+![stop_raster](https://user-images.githubusercontent.com/6987144/51979873-3383bd00-2486-11e9-947f-d79abb22023f.png)

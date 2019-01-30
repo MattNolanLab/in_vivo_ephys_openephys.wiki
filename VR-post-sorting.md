@@ -40,79 +40,22 @@ _(this is the name of the df in the main code)_
 * trial_numbers : array of position in cm corresponding with firing event times
 * trial_types : array of position in cm corresponding with firing event times
 
-## spatial data
 
-* time_ms : arrays of time in seconds, synchronized with the ephys data
+## Output figures
 
-Sampling rate of data is 30kS/second : time is calculated by dividing the index of the data frame (sampling points) by 30. 
+plots per cluster (curated)
 
-    position_data['time_ms'] = position_data['x_position_cm'].index/30 # convert sampling rate to time (ms) by dividing by 30
+(1) Waveforms - 50 example waveforms from the cluster are plotted (grey) for each channel on the tetrode on which the event was detected, with an average waveform overlaid (red). The x axis represents number of data samples (30k/sec), and the y axis shows change in voltage in mV.
 
-* position_cm : arrays of x coordinates of position of animal in virtual track in cm, synchronized with the ephys data
+![m5_2018-03-06_15-34-44_of_4_waveforms](https://user-images.githubusercontent.com/16649631/47219071-aa002180-d3a5-11e8-9724-6f43c6563241.png)
 
-Raw position is loaded:
+(2) 2 autocorrelograms - the first shows time between -10 and 10 milliseconds, the second shows between -250 and 250.
 
-    file_path = recording_folder + '/' + prm.get_movement_channel()
-    recorded_location = open_ephys_IO.get_data_continuous(prm, file_path)
+![m5_2018-03-06_15-34-](https://user-images.githubusercontent.com/16649631/47219072-aa002180-d3a5-11e8-8c79-5a6a405d341a.png)
+![m5_2018-03-06_15-34-44_of_4_autocorrelogram_250ms](https://user-images.githubusercontent.com/16649631/47219075-aa98b800-d3a5-11e8-9313-2a2db02d2294.png)
 
-Raw position is converted to cm. First, min and max of recorded location values are found, and the track length:
+(3) Spike histograms - plots number of spikes against sampling points in units of 1e7, and firing rate against speed of the animal in cm/s.
 
-    recorded_startpoint = min(recorded_location)
-    recorded_endpoint = max(recorded_location)
-    recorded_track_length = recorded_endpoint - recorded_startpoint
+![m5_2018-03-06_15-34-44_of_4_spike_histogram](https://user-images.githubusercontent.com/16649631/47219070-aa002180-d3a5-11e8-83e0-5c5ea5389681.png)
 
-Then, recorded track length is divided by the track length in cm to obtain the unit of recorded track length that represents 1 cm:
-
-    distance_unit = recorded_track_length/prm.get_track_length()  # Obtain distance unit (cm) by dividing recorded track length to actual track length
-
-Location in cm is then calculated :
-
-    location_in_cm = (recorded_location - recorded_startpoint) / distance_unit
-
-* trial_number : arrays of the current trial number, synchronized with the ephys data
-
-Trial number is calculated from location_in_cm (to be same size as location_in_cm):
-
-    new_trial_indices = np.where(location_diff < -150) # return indices where has restarted track location
-    unique_trials = np.arange(1, len(new_trial_indices), 1) 
-
-    for icount,i in enumerate(unique_trials):
-        trial_start_indices = new_trial_indices[icount]
-        next_trial_indices = new_trial_indices[icount+1]
-        trials[trial_start_indices:next_trial_indices] = i
-
-* trial_type : arrays of the current trial type (beaconed, non beaconed, probe), synchronized with the ephys data
-
-Trial type is represented with two DAQ pins. Logic:
-
-_pin 1 low and pin 2 low = beaconed_
-
-_pin 1 high and pin 2 low = non-beaconed_
-
-_pin 1 high and pin 2 high = probe_
-
-
-    trial_type = np.zeros((first.shape[1]))
-    for point,p in enumerate(trial_type):
-        if second[0,point] < 2 and first[0,point] < 2: # if beaconed
-            trial_type[point] = 0
-        if second[0,point] > 2 and first[0,point] < 2: # if non beaconed
-            trial_type[point] = 1
-        if second[0,point] > 2 and first[0,point] > 2: # if probe
-            trial_type[point] = 2
-
-
-## Spike data
-
-* x_position_cm : array of position in cm corresponding with firing event times
-
-firing times for each cluster is extracted: 
-
-    cluster_firing_indices = spike_data.firing_times[cluster_index]
-
-Then corresponding indices are found in spatial data
-
-    spike_data.x_position_cm[cluster_index] = spatial_data.x_position_cm[cluster_firing_indices].values
-    spike_data.trial_number[cluster_index] = spatial_data.trial_number[cluster_firing_indices].values
-    spike_data.trial_type[cluster_index] = spatial_data.trial_type[cluster_firing_indices].values
 

@@ -15,7 +15,8 @@ Specific parameters need to be set for the vr analysis environment.
 
 The spatial data frame contains processed data describing the position of the animal in the virtual reality. The columns are organized as follows:
 
-**vr_spatial_data (name of the df in the main code)**
+**processed_position_data** 
+_(name of the df in the main code)_
 
 * time_ms : arrays of time in seconds, synchronized with the ephys data
 * position_cm : arrays of x coordinates of position of animal in virtual track in cm, synchronized with the ephys data
@@ -28,8 +29,11 @@ The spatial data frame contains processed data describing the position of the an
 * stop_times : array of times which the animal has stopped
 
 
-**spike_data**
+**spatial_firing**
 _(this is the name of the df in the main code)_
+
+[every row is cluster]
+[column is a different analysis]
 
 * session_id : name of main recording folder (example: M5_2018-03-06_15-34-44_of)
 * cluster_id : id of cluster within session (1 - number of clusters)
@@ -37,9 +41,26 @@ _(this is the name of the df in the main code)_
 * primary_channel : channel where the event was detected on (1 - 4)
 * firing_times : array of all firing event times that belong to cluster from the vr (in sampling points)
 * x_position_cm : array of position in cm corresponding with firing event times
-* trial_numbers : array of position in cm corresponding with firing event times
-* trial_types : array of position in cm corresponding with firing event times
-
+* trial_numbers : array of trial numbers corresponding with firing event times
+* trial_types : array of trial types corresponding with firing event times
+* number_of_spikes : total number of spikes during session
+* mean_firing_rate : 
+* isolation : 
+* noise_overlap : 
+* peak_snr : 
+* random_snippets : 
+* speed_per_200ms : array of speed corresponding with firing event times
+* beaconed_position_cm : array of position in cm corresponding with firing event times in beaconed trials
+* beaconed_trial_number : array of trial number corresponding with firing event times in beaconed trials
+* nonbeaconed_position_cm : array of position in cm corresponding with firing event times in non beaconed trials
+* nonbeaconed_trial_number : array of trial number corresponding with firing event times in non beaconed trials
+* probe_position_cm : array of x position cm corresponding with firing event times in non beaconed trials
+* probe_trial_number : 
+* avg_spike_per_bin_b : 
+* avg_spike_per_bin_nb : 
+* avg_spike_per_bin_p : 
+* b_spike_number : 
+* nb_spike_number : 
 
 ## Output figures
 

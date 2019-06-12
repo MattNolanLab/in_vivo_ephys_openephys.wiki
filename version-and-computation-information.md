@@ -197,6 +197,8 @@ packages: cellranger, tidyverse, circular
 
 
 # Computer for running the analysis
+We use this for ~30 minute long 16 channel (30000/sec) tetrode recordings. The code contains parallel parts, so it is able to take advantage of more cores.
+
 nolanlab@ctr-pc-0040:~$ lscpu
 
 Architecture:          x86_64

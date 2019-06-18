@@ -15,6 +15,9 @@ This should only be made if the recording contains dead channels. Each channel i
 
 > 3
 
+
+You don't need to add an empty dead_channels file if there are no dead channels, but it will be handled if you do add an empty file.
+
 4. When the folder is fully copied, **put copied.txt in the folder** (so the script knows it's ready for sorting)
 
 Do not ever put more than 10 folders in this folder. The sorting computer has 250GB of space, which is used for temporary sorting files in addition to your files stored here. Please always check how many folders others put in there.
@@ -24,6 +27,8 @@ Do not ever put more than 10 folders in this folder. The sorting computer has 25
 2. Create a text file with any name and in each line put the end of the server path to a folder (same format as parameters file).
 3. Copy this text file to the sorting computer using an SSH connection to nolanlab/to_sort/downtime_sort
 These folders will be copied to the sorting computer one by one whenever nolanlab/to_sort/recordings is empty
+
+(You do not need to put copied.txt in these recordings, the script will know when it finished copying. Having the copied.txt makes no difference, so it is not a problem.)
 
 Your results will be uploaded to the server based on the path you gave in the parameters file.
 The sorting will be logged in sorting_log.txt that will be put in your recording folder on the server if possible. If your recording crashes, the folder name will be added to crashlist.txt that is located in nolanlab/to_sort/crashlist.txt

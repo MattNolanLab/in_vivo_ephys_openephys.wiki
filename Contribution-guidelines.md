@@ -1,3 +1,8 @@
+## Improving documentation
+
+Please submit issues if you find columns in the spatial_firing or position data frames that are not described on this wiki. These will be removed or documentation will be added.
+
+
 ## Adding new functions to the post-sorting code
 
 Write functions that operate on the spatial_firing or position data frames (see [open field post sorting documentation](https://github.com/MattNolanLab/in_vivo_ephys_openephys/wiki/open-field-post-sorting-(Python)) and are able to accept a data frame from one session or a combined data frame from multiple sessions.

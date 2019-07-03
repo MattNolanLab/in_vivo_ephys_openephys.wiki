@@ -15,7 +15,6 @@ Write functions that operate on the spatial_firing or position data frames (see 
 
 (4) Add your function to a new file in the PostSorting folder and submit a pull request.
 
-Thank you!
 
 --------------------------------------------------------------------------------------------
 For example:
@@ -36,3 +35,6 @@ For example:
 
 
 example documentation: new_interesting_measure is a measure of some spatial firing property of the cell (add references if psosible), it is given in meters.
+
+
+Thank you!

@@ -19,6 +19,8 @@ Write functions that operate on the spatial_firing or position data frames (see 
 
 Have a discussion in the lab (or submit a github issue) about whether your plot should be added to the combined figure or just as a new folder in Figures.
 
+(6) Delete your branch if it's merged and you don't need it anymore.
+
 --------------------------------------------------------------------------------------------
 For example:
 

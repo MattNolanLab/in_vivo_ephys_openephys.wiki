@@ -15,6 +15,9 @@ Write functions that operate on the spatial_firing or position data frames (see 
 
 (4) Add your function to a new file in the PostSorting folder and submit a pull request.
 
+(5) If you're also adding plots to visualize the new thing you added, please add the plotting function to PostSorting/make_plots.py or to PostSorting/open_field_make_plots.py
+
+Have a discussion in the lab (or submit a github issue) about whether your plot should be added to the combined figure or just as a new folder in Figures.
 
 --------------------------------------------------------------------------------------------
 For example:

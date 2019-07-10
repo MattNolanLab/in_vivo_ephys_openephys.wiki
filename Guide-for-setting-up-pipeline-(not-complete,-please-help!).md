@@ -11,14 +11,14 @@ check if this worked on the terminal by checking the version of conda you instal
 (3) Make a conda environment. We use [PyCharm](https://www.jetbrains.com/pycharm/download/#section=linux) and make the environment in Settings/ProjectInterpreter
 
 (4) Install the following Python packages:
-pandas
-joblib
-cmocean
-scipy
-matplotlib
-numba
-xlrd
-rpy2
+pandas,
+joblib,
+cmocean,
+scipy,
+matplotlib,
+numba,
+xlrd,
+rpy2,
 skimage (scikit-image)
 
 (the rest of the dependencies seem to be included in conda)

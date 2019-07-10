@@ -8,7 +8,7 @@ check if this worked on the terminal by checking the version of conda you instal
 
 `conda -V`
 
-(3) Make a conda environment. We use (PyCharm](https://www.jetbrains.com/pycharm/download/#section=linux)) and make the environment in Settings/ProjectInterpreter
+(3) Make a conda environment. We use [PyCharm](https://www.jetbrains.com/pycharm/download/#section=linux) and make the environment in Settings/ProjectInterpreter
 
 (4) Install the following Python packages:
 pandas
@@ -23,7 +23,7 @@ skimage (scikit-image)
 
 (the rest of the dependencies seem to be included in conda)
 
-(5) Install MountainSort 3 (Version: 0.11.5) https://mountainsort.readthedocs.io/en/latest/ and test if it works following the instructions in the MS docs
+(5) Install [MountainSort 3](https://mountainsort.readthedocs.io/en/latest/) (Version: 0.11.5) and test if it works following the instructions in the MS docs
 
 (6) Change the folder paths in control_sorting_anlysis.py to your own
 

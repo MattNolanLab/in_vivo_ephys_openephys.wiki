@@ -9,6 +9,20 @@ check if this worked on the terminal by checking the version of conda you instal
 (3) Make a conda environment. We use (PyCharm](https://www.jetbrains.com/pycharm/download/#section=linux)) and make the environment in Settings/ProjectInterpreter
 
 (4) Install the following Python packages:
+pandas
+joblib
+cmocean
+scipy
+matplotlib
+numba
+xlrd
+rpy2
+skimage (scikit-image)
 
+(the rest of the dependencies seem to be included in conda)
 
+(5) Install MountainSort 3 (Version: 0.11.5) https://mountainsort.readthedocs.io/en/latest/ and test if it works following the instructions in the MS docs
 
+(6) Change the folder paths in control_sorting_anlysis.py to your own
+
+Good luck, and please give us feedback (in issues) on these instructions so they eventually become more helpful. Thank you!

@@ -7,7 +7,7 @@
 This should be added to every recording folder before the analysis is done. The first row should have the session type, which is either vr or openfield. The second line should have the location on the server starting from your name, so for example:
 > openfield
 
-> Klara/Open_field_opto_tagging_p038/M3_2018-03-13_10-44-37_of
+> Klara/Opto_tagging_experiment/M3_2018-03-13_10-44-37_of
 
 ### dead_channels.txt
 This should only be made if the recording contains dead channels. Each channel id for a dead channel (1-16) should be in a new line. So for example if 1 and 3 are dead, dead_channels.txt should have

@@ -4,10 +4,13 @@
 3. Copy the whole recording folder including paramters.txt and dead_channels.txt and any movement information to nolanlab/to_sort/recordings
 
 ### parameters.txt
-This should be added to every recording folder before the analysis is done. The first row should have the session type, which is either vr or openfield. The second line should have the location on the server starting from your name, so for example:
+This should be added to every recording folder before the analysis is done. The first row should have the session type, which is either vr or openfield. The second line should have the location on the server starting from your name. The third line (optional) can contain tags for analysis, which is either interleaved_opto or delete_two_minutes. Tags should be separated by *. So for example:
+
 > openfield
 
 > Klara/Opto_tagging_experiment/M3_2018-03-13_10-44-37_of
+
+> interleaved_opto*delete_two_minutes
 
 ### dead_channels.txt
 This should only be made if the recording contains dead channels. Each channel id for a dead channel (1-16) should be in a new line. So for example if 1 and 3 are dead, dead_channels.txt should have

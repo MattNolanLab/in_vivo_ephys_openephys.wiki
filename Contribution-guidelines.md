@@ -42,4 +42,17 @@ For example:
 example documentation: new_interesting_measure is a measure of some spatial firing property of the cell (add references if psosible), it is given in meters.
 
 
+## Adding new tags to the parameter file
+
+(1) Decide on a good descriptive name that doesn't exist yet (check 'User guide for using the sorting computer')
+
+(2) Add implementation to process_running_parameter_tag() in post_process_sorted_data.py
+
+(3) Add the tag to parameters (so you can check whether the tag exists later on)
+
+(4) Implement changes in the code if your tag is in the parameters.txt file
+
+(5) Make sure to add the tag to the parameters file of the recordings that need to have it.
+
+
 Thank you!

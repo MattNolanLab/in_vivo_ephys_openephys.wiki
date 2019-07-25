@@ -14,7 +14,9 @@ This should be added to every recording folder before the analysis is done. The 
 
 Existing tags:
 interleaved_opto
+
 delete_two_minutes
+
 pixel_ratio=490
 
 ### dead_channels.txt

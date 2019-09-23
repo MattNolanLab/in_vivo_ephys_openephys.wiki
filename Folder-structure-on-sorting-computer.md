@@ -9,7 +9,7 @@ copy recording folders here
 put lists of recordings to sort on server here
 
 ### Sorting files:
-> /home/nolanlab/to_sort/sort_downtime/sorting_files
+> /home/nolanlab/to_sort/sorting_files
 
 There is a backup of this folder in \\cmvm.datastore.ed.ac.uk\cmvm\sbms\groups\mnolan_NolanLab\ActiveProjects\Klara\sorting_files
 

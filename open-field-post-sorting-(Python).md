@@ -97,6 +97,12 @@ For example on this image, the yellow circles represent the local maximum that t
 
 * hd_stat : the raw test statistic from the Kuiper test described above
 
+* rayleigh_score : This test is used to identify a non-uniform distribution, i.e. it is designed for detecting an unimodal deviation from uniformity. More precisely, it assumes the following hypotheses: - H0 (null hypothesis): The population is distributed uniformly around the circle. - H1 (alternative hypothesis): The population is not distributed uniformly around the circle. Small p-values suggest to reject the null hypothesis. 
+
+This is an alternative to using the population mean vector as a head-directions score.
+
+https://docs.astropy.org/en/stable/_modules/astropy/stats/circstats.html#rayleightest
+
 * hd_correlation_first_vs_second_half : Pearson correlation coefficient calculated from correlating normalized histograms of head-directions from the first and second half of the session
 
 * hd_correlation_first_vs_second_half_p : corresponding p value for correlation

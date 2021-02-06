@@ -34,7 +34,7 @@ For paired (concatenated) sorting:
 
 paired=<path_to_paired_recording_folder>
 
-session_type_paired=<openfield> or <vr>
+session_type_paired= openfield or vr
 
 ### dead_channels.txt
 This should only be made if the recording contains dead channels. Each channel id for a dead channel (1-16) should be in a new line. So for example if 1 and 3 are dead, dead_channels.txt should have

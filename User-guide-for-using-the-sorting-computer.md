@@ -28,6 +28,14 @@ track_length=300 (float)
 
 cue_conditioned_goal=True (float)
 
+recorrding_length_minutes=30.0    # this parameter clips recordings at x minutes (both recordings in the case of paired sorting)
+
+For paired (concatenated) sorting:
+
+paired=<path_to_paired_recording_folder>
+
+session_type_paired=<openfield> or <vr>
+
 ### dead_channels.txt
 This should only be made if the recording contains dead channels. Each channel id for a dead channel (1-16) should be in a new line. So for example if 1 and 3 are dead, dead_channels.txt should have
 > 1

@@ -12,7 +12,7 @@ This should be added to every recording folder before the analysis is done. The 
 
 > interleaved_opto*delete_two_minutes
 
-Existing tags:
+*Existing tags:*
 
 interleaved_opto
 

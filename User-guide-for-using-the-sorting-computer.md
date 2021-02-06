@@ -32,7 +32,7 @@ recorrding_length_minutes=30.0    # this parameter clips recordings at x minutes
 
 For paired (concatenated) sorting:
 
-paired=<path_to_paired_recording_folder>
+paired=path_to_paired_recording_folder
 
 session_type_paired= openfield or vr
 
